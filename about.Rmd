@@ -1,0 +1,24 @@
+## Author 
+
+-**Name:** Itzel Sanchez 
+- **Email:** Isanch38@illinois.edu
+
+## Purpose 
+
+Redlining is a important issue, especially as a person Living in Chicago, one of the most segregated places in the U.S. I've firsthand 
+witnessed how redlining has affected our city. This is a systematic issue that needs to be addressed and I want this graph to be used so that people can visualize the disproportionality based on race. This graph and table show how HOLC grades(a ranking system on neighborhoods) in different metropolitan areas differ depending on the selected racial group. I hope that by visualizing it, people can realize that its still prevelant. 
+
+
+## Data 
+
+
+The data comes from fivethirtyeight/data on github, this data was made based on an article written about "The lasting Legacy Of 
+Redlining". In my graph and table I use data from its population total for each race. Using data from each metropolitan 
+area to showcase the holistic grading data. The holistic grading data is used to function for each metropolitan area and the percentage of any races' population within the surrounding area that is chosen. The local quotient data, providing us 
+with information about  how represented a group is, is relevant and is used as input. So for example. Choosing a certain metropolitan area, then looking at 
+the local *any race* Pop. Within Zone and comparing it to the surrounding pop. within zone clearly shows a difference, through the 
+percentage amounts. 
+
+## References 
+- [Redlining-Metro Areas from hfuong github](https://github.com/fivethirtyeight/data/blob/master/redlining/metro-grades.csv) 
+- [GGlot2](https://ggplot2.tidyverse.org/reference/ggtheme.html)
