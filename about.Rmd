@@ -5,19 +5,20 @@
 
 ## Purpose 
 
-Redlining is a important issue, especially as a person Living in Chicago, one of the most segregated places in the U.S. I've firsthand 
-witnessed how redlining has affected our city. This is a systematic issue that needs to be addressed and I want this graph to be used so that people can visualize the disproportionality based on race. This graph and table show how HOLC grades(a ranking system on neighborhoods) in different metropolitan areas differ depending on the selected racial group. I hope that by visualizing it, people can realize that its still prevelant. 
-
+Redlining remains a significant issue, Particularly In Chicago (My hometown), one of the most segregated Cities in the U.S. Having witnessed its effects firsthand, this systemic issue has shaped communities and contributed to longstanding racial and economic disparities. I created this graph to help visualize these inequalities by illustrating how HOLC grades, a historical neighborhood ranking system, vary across metropolitan areas based on the selected racial group. By presenting this information through both graphical and tabular formats, I hope to showcase the lasting impact of redlining in the U.S. 
 
 ## Data 
 
+The data used in this project comes from the fivethirtyeight/data Github repository, and is based on an article written about "The lasting Legacy Of 
+Redlining". The graphical and tabular visuals use data from its "population total" for each race. Using data across metropolitan areas to showcase the holistic grading data. 
 
-The data comes from fivethirtyeight/data on github, this data was made based on an article written about "The lasting Legacy Of 
-Redlining". In my graph and table I use data from its population total for each race. Using data from each metropolitan 
-area to showcase the holistic grading data. The holistic grading data is used to function for each metropolitan area and the percentage of any races' population within the surrounding area that is chosen. The local quotient data, providing us 
-with information about  how represented a group is, is relevant and is used as input. So for example. Choosing a certain metropolitan area, then looking at 
-the local *any race* Pop. Within Zone and comparing it to the surrounding pop. within zone clearly shows a difference, through the 
-percentage amounts. 
+
+Throughout the application, users are allowed to select a metropolitan area and compare demographic information, such as the percentage of a racial group living within a HOLC-designated zone versus the percentage living in the surrounding area. 
+
+
+The local quotient data provides users with information about how represented a racial group is within a specific area compared to the surrounding population. For example, a user first selects a metropolitan area,  
+then looks at the "local *any race* Pop. Within Zone" (particular racial group within a zone) and comparing it to the "surrounding pop. within zone" (surrounding population). demonstrating the effects of redlining in such models. 
+
 
 ## References 
 - [Redlining-Metro Areas from hfuong github](https://github.com/fivethirtyeight/data/blob/master/redlining/metro-grades.csv) 
